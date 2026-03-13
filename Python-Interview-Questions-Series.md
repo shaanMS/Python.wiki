@@ -182,6 +182,3 @@ Basics से लेकर GIL, decorators, async, memory, OOP, libraries (NumPy
   <img src="https://img.shields.io/badge/Practice%20Daily-LeetCode%20%2B%20GFG-2196F3?style=for-the-badge" alt="Practice">
   <img src="https://img.shields.io/badge/All%20The%20Best-Lucknow%20to%20FAANG-FF9800?style=for-the-badge" alt="Best Wishes">
 </p>
-
-**Pro Tip**: हर question के साथ code example + time/space complexity + edge cases discuss करो – interviewers impress होते हैं!  
-किसी section में solutions, more questions, या specific topic (e.g., FastAPI या RAG) चाहिए? बताओ 😎🚀

@@ -324,7 +324,3 @@ Theory + Coding questions – practice on LeetCode, GeeksforGeeks, HackerRank.
 - Coding → time/space complexity discuss karo  
 - Practice daily 5-10 questions  
 - All the best for interviews! 🚀 Lucknow se FAANG tak pahunchne ka time aa gaya 😎
-
-Copy-paste करके GitHub README.md, Notion, Obsidian, या personal notes में save कर लो। Collapsible sections से page clean रहेगा।  
-
-कुछ section में और questions add करने हों या solutions चाहिए, बताना! 😊

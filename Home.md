@@ -55,10 +55,10 @@ Theory + Coding questions – practice on LeetCode, GeeksforGeeks, HackerRank.
 38. What is sys module? Common uses.  
 39. Explain os module basics.  
 40. What is __future__ imports?
-
+41. match Case In python 
 </details>
 
----
+---C
 
 ## 2. Data Structures & Collections (41–80)
 
